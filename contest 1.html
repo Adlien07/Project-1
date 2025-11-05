@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real Estate Agent</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f8f8;
+    }
+
+    header {
+      background-color: #2e7d32;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #388e3c;
+      padding: 0.5rem;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 20px;
+    }
+
+    /* Listings Grid */
+    .listings-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .listing {
+      background-color: white;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .listing img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .listing .info {
+      padding: 15px;
+    }
+
+    .listing h3 {
+      margin: 0 0 10px;
+      color: #2e7d32;
+    }
+
+    /* Responsive Layout */
+    @media (max-width: 768px) {
+      .listings-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Testimonials */
+    blockquote {
+      background: #fff;
+      border-left: 5px solid #2e7d32;
+      margin: 20px 0;
+      padding: 15px 20px;
+      font-style: italic;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background-color: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Real Estate Agent</h1>
+    <p>Helping you find your dream home</p>
+  </header>
+
+  <nav>
+    <a href="#listings">Listings</a>
+    <a href="#about">About Me</a>
+    <a href="#testimonials">Testimonials</a>
+  </nav>
+
+  <!-- Listings Grid -->
+  <section id="listings">
+    <h2>Property Listings</h2>
+    <div class="listings-grid">
+      <div class="listing">
+        <img src="C:\Users\ADLIEN G A\Music\contest\house 1.jpeg" alt="House 1">
+        <div class="info">
+          <h3>Luxury Villa</h3>
+          <p>3 BHK villa with pool and garden view. ₹1.2 Cr</p>
+        </div>
+      </div>
+      <div class="listing">
+        <img src="C:\Users\ADLIEN G A\Music\contest\house 2.jpeg" alt="House 2">
+        <div class="info">
+          <h3>Modern Apartment</h3>
+          <p>2 BHK apartment near city center. ₹85 Lakh</p>
+        </div>
+      </div>
+      <div class="listing">
+        <img src="C:\Users\ADLIEN G A\Music\contest\house 3.jpeg" alt="House 3">
+        <div class="info">
+          <h3>Cozy Cottage</h3>
+          <p>2 BHK cottage with mountain view. ₹75 Lakh</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hi, I'm <strong>Adlien</strong>, a certified real estate agent with over 8 years of experience helping clients buy, sell, and rent properties across the city. I’m passionate about turning your property dreams into reality.</p>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <h2>Testimonials</h2>
+
+    <blockquote>
+      "Adlien made our home-buying process smooth and stress-free. Highly recommend her professional service!"
+      <footer>- Ankit & Priya</footer>
+    </blockquote>
+
+    <blockquote>
+      "She understood exactly what we wanted and found the perfect apartment for us in record time."
+      <footer>- Rohit Mehta</footer>
+    </blockquote>
+  </section>
+
+  <footer>
+    <p>© 2025 Real Estate Agent | Designed by Adlien Jijolien</p>
+  </footer>
+
+</body>
+</html>
